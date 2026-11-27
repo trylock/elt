@@ -396,7 +396,7 @@ window.addEventListener("DOMContentLoaded", function () {
    */
   var generateFilledFormSVG = function (template, fields) {
     var form = template.cloneNode(true);
-    form.removeAttribute("width");
+    form.removeAttribute("height");
 
     console.assert(form instanceof SVGElement);
 
